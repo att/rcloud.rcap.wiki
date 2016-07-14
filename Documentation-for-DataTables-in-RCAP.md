@@ -59,7 +59,7 @@ fontSizeExample <- function() {
     data = mtcars
     options = list(
       thSize = "12px",
-      tbSize = "11px"
+      tdSize = "11px"
     )
   )
 }
