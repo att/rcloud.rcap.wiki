@@ -21,7 +21,7 @@ mtcars$series <- lapply(seq_along(mtcars$mpg),
 View(mtcars)
 ```
 
-Such columns will be automatically detected, and the default plot will be a histogram. However, other types of plots (line graph, boxplot) can be specified in sparkOptions, a list object with elements called "linegraph" or "boxplot" which are vectors of column names.
+Such columns will be automatically detected, and the default plot will be a histogram. However, other types of plots (line graph, boxplot) can be specified in sparkOptions, a list object with elements called "line" or "box" which are vectors of column names.
 
 ```
 sparklinesExample <- function() {
