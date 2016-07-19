@@ -83,7 +83,17 @@ rightAlignExample <<- function() {
 * Commas
 * Fixed number of decimal places
 
+```
+numericFormatExample <<- function() {
+    list(
+        data = data.frame(big = rnorm(100)*1000,
+            little = rnorm(100)),
+        options = list(
+            thousands = ",",
+            decimalPlaces = 3))
+}
 
+```
 
 JS TODO:
 
