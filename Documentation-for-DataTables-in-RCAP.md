@@ -75,7 +75,7 @@ td { font-size: 11px; }
 ```
 rightAlignExample <<- function() {
   list(
-    data = mtcas,
+    data = mtcars,
     options = list(
       rightAlign = c("mpg", "wt")
     )
