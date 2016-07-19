@@ -24,7 +24,7 @@ View(mtcars)
 Such columns will be automatically detected, and the default plot will be a histogram. However, other types of plots (line graph, boxplot) can be specified in sparkOptions, a list object with elements called "line" or "box" which are vectors of column names.
 
 ```
-sparklinesExample <- function() {
+sparklinesExample <<- function() {
 	testData <- mtcars
 	mtcars$series <- lapply(seq_along(mtcars$mpg), 
 						function(x) rnorm(rpois(1, lambda = 10)))
@@ -39,7 +39,7 @@ sparklinesExample <- function() {
 In DataTable, column widths must be specified as percentages.
 
 ```
-columnWidthsExample <- function {
+columnWidthsExample <<- function {
 	list(
     data = mtcars,
     options = list(
@@ -54,7 +54,7 @@ columnWidthsExample <- function {
 Both the font sizes for table header and table body can be specified.
 
 ```
-fontSizeExample <- function() {
+fontSizeExample <<- function() {
   list(
     data = mtcars
     options = list(
@@ -73,7 +73,7 @@ td { font-size: 11px; }
 ### Right-align
 
 ```
-rightAlignExample <- function() {
+rightAlignExample <<- function() {
   list(
     data = mtcas,
     options = list(
