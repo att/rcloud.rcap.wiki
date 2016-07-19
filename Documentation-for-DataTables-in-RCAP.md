@@ -40,7 +40,7 @@ In DataTable, column widths must be specified as percentages.
 
 ```
 columnWidthsExample <<- function {
-	list(
+  list(
     data = mtcars,
     options = list(
       columnWidths = c("50%", rep("5%", 10))
@@ -56,18 +56,13 @@ Both the font sizes for table header and table body can be specified.
 ```
 fontSizeExample <<- function() {
   list(
-    data = mtcars
+    data = mtcars,
     options = list(
       thSize = "12px",
       tdSize = "11px"
     )
   )
 }
-```
-
-```
-th { font-size: 12px; }
-td { font-size: 11px; }
 ```
 
 ### Right-align
