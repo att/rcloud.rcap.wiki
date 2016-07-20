@@ -95,10 +95,6 @@ numericFormatExample <<- function() {
 
 ```
 
-JS TODO:
-
-* Default number of rows shown
-* Colour code values
-
 JS should not over ride options specified by the R code in notebooks
+
 **Precedence:** R notebook code > GUI setting > JS defaults 
