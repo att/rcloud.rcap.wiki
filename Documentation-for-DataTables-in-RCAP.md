@@ -80,8 +80,7 @@ rightAlignExample <<- function() {
 
 ### Format numeric columns
 
-* Commas
-* Fixed number of decimal places
+Fixed number of decimal places
 
 ```
 numericFormatExample <<- function() {
@@ -89,7 +88,6 @@ numericFormatExample <<- function() {
         data = data.frame(big = rnorm(100)*1000,
             little = rnorm(100)),
         options = list(
-            thousands = ",",
             decimalPlaces = 3))
 }
 
