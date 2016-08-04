@@ -1,0 +1,1 @@
+This page contains some examples of how to use the timer control in RCAP
