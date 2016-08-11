@@ -93,6 +93,35 @@ numericFormatExample <<- function() {
 
 ```
 
+### Add column colors
+Both background and font colors can be added to columns in the data. Note you can pass hex colors as well as named colors. Also note the American English spelling of color, the British English spelling is not currently supported.
+
+#### Background colors
+
+```
+changeColumnColorsExample <<- function() {
+  list(
+    data = mtcars,
+    options = list(
+      columnColor = c("mpg" = "red", "cyl" = "blue")
+    )
+  )
+}
+```
+
+#### Text colors
+
+```
+changeColumnFontColorExample <<- function() {
+  list(
+    data = mtcars,
+    options = list(
+      textColor = c("hp" = "#1940C8", "drat" = "green")
+    )
+  )
+}
+```
+
 JS should not over ride options specified by the R code in notebooks
 
 **Precedence:** R notebook code > GUI setting > JS defaults 
