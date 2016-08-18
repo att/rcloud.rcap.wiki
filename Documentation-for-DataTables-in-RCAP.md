@@ -122,6 +122,22 @@ changeColumnFontColorExample <<- function() {
 }
 ```
 
+#### Conditional Formatting
+We can also edit cell text and background colors using conditional formatting. Note: cell colors take precedence over column background and text colors.
+
+```
+changeCellColorExample <<- function() {
+  list(
+    data = mtcars,
+    options = list(
+      cellColor = list("hp" = ifelse(mtcars$hp > 95, "red", 
+                                     ifelse(mtcars$hp < 90, "blue", "green"))),
+      cellBgColor = list("am" = ifelse(mtcars$am == 1, "green", "blue"))
+    )
+  )
+}
+```
+
 JS should not over ride options specified by the R code in notebooks
 
 **Precedence:** R notebook code > GUI setting > JS defaults 
