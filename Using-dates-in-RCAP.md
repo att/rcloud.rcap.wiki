@@ -38,7 +38,7 @@ createDateSequence <<- function() {
 }
 ```
 
-## Selecting a Start and End Dates
+## Selecting Start and End Dates
 Under "Use interval" of the Date Range form control, selecting "Select an option" (i.e. the default) will allow the user to select both start and end dates. These values are then returned by the client side to the RCloud notebook from which they can be called. First, we again need to set up a default list containing dates assigned to the names `from` and `to`.
 
 ```
