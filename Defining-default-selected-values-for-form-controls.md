@@ -5,6 +5,7 @@ Suppose we have a dropdown list, checkbox group or multi-select list in an RCAP 
 We can define defaults by returning our values in a list.
 
 ```
+# Cell 1
 getVals <<- function(){
   list(value = c("potatoes", "tomatoes", "plums"),
        selected = c("plums", "tomatoes"))
