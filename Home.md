@@ -1,1 +1,1 @@
-Welcome to the RCAP wiki!
+Welcome to the RCAP wiki.
